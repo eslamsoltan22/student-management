@@ -1,0 +1,18 @@
+<h2>Students</h2>
+
+@if (students.length === 0) {
+
+<p>No Students Found</p>
+
+} @else {
+
+@for (student of students; track student.id) {
+
+<app-student-card
+  [student]="student"
+  (deleteStudent)="deleteStudent($event)">
+</app-student-card>
+
+}
+
+}

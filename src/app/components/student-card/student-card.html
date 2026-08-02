@@ -1,0 +1,27 @@
+<div class="card">
+
+  <h3>{{ student.name }}</h3>
+
+  <p>Status: {{ student.status }}</p>
+
+  <button (click)="toggleDetails()">
+    Show Details
+  </button>
+
+  <button (click)="delete()">
+    Delete
+  </button>
+
+  @if(student.showDetails){
+
+    <hr>
+
+    <p>Age : {{ student.age }}</p>
+
+    <p>Grade : {{ student.grade }}</p>
+
+    <p>Result : {{ student.grade | passStatus }}</p>
+
+  }
+
+</div>
